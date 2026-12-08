@@ -154,8 +154,9 @@
       <scope>test</scope>
     </dependency>
   </dependencies>
-
+  
   <build>
+    <finalName>petclinic</finalName>
     <plugins>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
@@ -307,7 +308,7 @@
     <profile>
       <id>css</id>
       <build>
-        <finalName>petclinic</finalName>
+    
         <plugins>
           <plugin>
             <groupId>org.apache.maven.plugins</groupId>
